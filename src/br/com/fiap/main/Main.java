@@ -8,39 +8,37 @@ import java.util.Scanner;
 
 public class Main {
     static void main(String[] args) {
+
         DespesaFamiliar despesa = new DespesaFamiliar();
-        Scanner scanner = new Scanner(System.in);
 
-        System.out.printf("digite a renda familiar: ");
-        despesa.rendaFamiliar = scanner.nextDouble();
+        Scanner scanner;
+        try {
+            scanner = new Scanner(System.in);
 
-        System.out.printf("digite o numero de moradores: ");
-        despesa.numeroDeMoradores = scanner.nextInt();
+            System.out.printf("digite a renda familiar: ");
+            despesa.rendaFamiliar = scanner.nextDouble();
 
-        System.out.printf("digite o valor da conta de agua: ");
-        despesa.gastoComAgua = scanner.nextDouble();
+            System.out.printf("digite o numero de moradores: ");
+            despesa.numeroDeMoradores = scanner.nextInt();
 
-        System.out.printf("digite o valor da conta de luz: ");
-        despesa.gastoComLuz = scanner.nextDouble();
+            System.out.printf("digite o valor da conta de agua: ");
+            despesa.gastoComAgua = scanner.nextDouble();
 
-        System.out.printf("digite o valor da conta de internet: ");
-        despesa.gastoComInternet = scanner.nextDouble();
+            System.out.printf("digite o valor da conta de luz: ");
+            despesa.gastoComLuz = scanner.nextDouble();
 
-        System.out.printf("digite o valor da mensalidade da academia: ");
-        despesa.valorMensalidadeDaAcademia = scanner.nextDouble();
+            System.out.printf("digite o valor da conta de internet: ");
+            despesa.gastoComInternet = scanner.nextDouble();
 
-        despesa.calcularTotalDeDespesas();
-        despesa.calcularRendaFamiliarLiquida();
+            System.out.printf("digite o valor da mensalidade da academia: ");
+            despesa.valorMensalidadeDaAcademia = scanner.nextDouble();
 
-        System.out.printf("Renda familiar: R$ %.3f\nDespesas totais: R$ %.3f\nRenda liquida: R$ %.3f", despesa.rendaFamiliar, despesa.calcularTotalDeDespesas(), despesa.calcularRendaFamiliarLiquida());
+            despesa.calcularTotalDeDespesas();
+            despesa.calcularRendaFamiliarLiquida();
 
-
-
-
-
-
-
-
-        scanner.close();
+            System.out.printf("Renda familiar: R$ %.3f\nDespesas totais: R$ %.3f\nRenda liquida: R$ %.3f", despesa.rendaFamiliar, despesa.calcularTotalDeDespesas(), despesa.calcularRendaFamiliarLiquida());
+        } catch (Exception e) {
+            System.out.println("Algum valor ou o número de moradores foi digitado incorretamente.");
+        }
     }
 }
