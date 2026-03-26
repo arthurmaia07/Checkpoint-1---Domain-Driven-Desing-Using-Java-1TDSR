@@ -1,6 +1,6 @@
 // João Arthur Maia Almeida RM 573458
-// Lucas José RM 565561
-// Guilherme Ribeiro Matias RM 573890
+// Lucas José Paolillo Vasconcelos RM 565561
+// Thiago Dias Gomes RM 569675
 package br.com.fiap.main;
 import br.com.fiap.bean.DespesaFamiliar;
 
