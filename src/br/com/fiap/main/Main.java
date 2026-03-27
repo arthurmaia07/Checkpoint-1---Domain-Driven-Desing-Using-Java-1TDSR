@@ -37,8 +37,12 @@ public class Main {
             despesa.calcularRendaFamiliarLiquida();
 
             System.out.printf("Renda familiar: R$ %.3f\nDespesas totais: R$ %.3f\nRenda liquida: R$ %.3f", despesa.rendaFamiliar, despesa.calcularTotalDeDespesas(), despesa.calcularRendaFamiliarLiquida());
-        } catch (Exception e) {
+
+            scanner.close();
+        }
+        catch (Exception e) {
             System.out.println("Algum valor ou o número de moradores foi digitado incorretamente.");
+
         }
     }
 }
